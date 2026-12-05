@@ -1,0 +1,2 @@
+n,sensitivity,specificity,ppv,p_exc_given_prev,p_exc_given_not
+1043,0.5048,0.7816,0.5,0.5,0.2152

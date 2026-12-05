@@ -1,0 +1,4 @@
+substitution,geometric_mean,median,mean
+DL/2 (default),36.64,31.0,392.27
+DL/sqrt(2),40.65,31.0,392.89
+DL,45.09,31.0,393.77

@@ -1,0 +1,29 @@
+station_key,station_name,n,exceed,rate,ci_low,ci_high
+191,Bean Hollow State Beach,522,7,0.0134,0.0065,0.0274
+712,Sharp Park Beach #6,153,3,0.0196,0.0067,0.0561
+711,Sharp Park Beach #3,396,8,0.0202,0.0103,0.0394
+632,Pescadero State Beach,522,13,0.0249,0.0146,0.0421
+648,Pomponio State Beach,526,24,0.0456,0.0309,0.067
+422,Gazos Creek Access,524,31,0.0592,0.042,0.0827
+693,San Gregorio State Beach,391,24,0.0614,0.0416,0.0897
+652,Rockaway Beach,527,35,0.0664,0.0481,0.091
+276,Coyote Point County Park,478,40,0.0837,0.0621,0.1119
+785,Kiteboard Beach,392,39,0.0995,0.0736,0.1331
+725,Surfers Beach,510,53,0.1039,0.0803,0.1334
+1120,Linda Mar Beach #7,265,28,0.1057,0.0741,0.1485
+419,Francis State Beach,537,58,0.108,0.0845,0.1371
+626,Oyster Point Marina,369,46,0.1247,0.0948,0.1623
+318,Dunes State Beach,523,68,0.13,0.1039,0.1616
+656,Roosevelt State Beach,530,78,0.1472,0.1195,0.1799
+636,Pillar Point #8,534,83,0.1554,0.1272,0.1886
+731,Venice Beach,468,97,0.2073,0.173,0.2463
+94,Aquatic Park,490,102,0.2082,0.1746,0.2463
+1033,"Gull Park, Foster City",337,77,0.2285,0.1869,0.2762
+784,Lakeshore Park Rec Center,493,114,0.2312,0.1962,0.2704
+635,Pillar Point #7,535,136,0.2542,0.2192,0.2928
+408,Fitzgerald Marine (Moss Beach),449,118,0.2628,0.2242,0.3054
+1032,Marlin Park,338,93,0.2751,0.2303,0.3251
+812,Pillar Point #5,539,192,0.3562,0.3169,0.3975
+813,Pillar Point #9,538,195,0.3625,0.3229,0.4039
+963,Erckenbrack Park,344,136,0.3953,0.3451,0.4479
+782,Linda Mar Beach #5,540,259,0.4796,0.4378,0.5218

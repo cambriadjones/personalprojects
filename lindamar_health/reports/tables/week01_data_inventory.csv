@@ -1,0 +1,8 @@
+dataset,source,rows_or_days,start,end,notes
+Beach & creek bacteria (BeachWatch + CEDEN),data.ca.gov,80349,1998-10-06,2026-10-19,"52 San Mateo stations; 7,134 rows at Linda Mar"
+"Sewer spills, City of Pacifica (CIWQS)",State Water Board,172,2007-05-13,2026-10-08,38 reached surface water
+Beach advisories / closures,data.ca.gov,4509,1999-06-24,2026-03-04,510 at Linda Mar
+Daily rain (GHCN gauges + Open-Meteo),NOAA NCEI / Open-Meteo,8009,2005-01-01,2026-12-05,84% of days from a Pacifica gauge
+"Waves (NDBC 46012, 46026 backup)",NOAA NDBC,7617,2004-12-31,2026-12-05,4.9% of days missing
+"Tides, predicted (9414290 San Francisco)",NOAA CO-OPS,8035,2005-01-01,2026-12-31,complete
+Creek flow proxy (USGS 11162630 Pilarcitos),USGS,8008,2005-01-01,2026-12-04,San Pedro Creek gauge has no daily record
