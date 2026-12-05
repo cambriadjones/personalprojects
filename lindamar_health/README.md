@@ -1,7 +1,7 @@
-# Linda Mar Surfer Health & Sewage Pollution
+# Linda Mar Surfer Health & Pollution
 **Biostatistics & Data Science** · Cambria Jones
 
-> Predicting when surfing at Linda Mar Beach is unsafe, estimating how many surfers get sick, and ranking city fixes by illness prevented per dollar.
+> From sewage pollution data, predicting when surfing at Linda Mar Beach is unsafe, estimating how many surfers get sick, and ranking city fixes by illness prevented per dollar.
 
 ## Abstract
 
